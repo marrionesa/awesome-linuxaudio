@@ -422,7 +422,7 @@ List keys:
 * [sox](http://sox.sourceforge.net) - Swiss army knife of sound processing ([◼](https://packages.debian.org/sid/sox))
 * [sync-audio-tracks](https://github.com/alopatindev/sync-audio-tracks/) - Audio tracks synchronization command-line tool for video editors that don't support it
 * [taptempo](https://taptempo.tuxfamily.org/) - A command line tap tempo. Hit enter key with style and you'll get the corresponding number of beats per minute (BPM). ([◼](https://packages.debian.org/sid/taptempo))
-
+* [UVRStem](https://marrionesa.github.io/uvrstem/) - Open-source desktop app for local vocal and instrumental separation, built with Rust, Tauri 2 and ONNX Runtime.
 
 ### Audio utilities - Meters & Analysis
 
